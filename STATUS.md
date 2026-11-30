@@ -1,6 +1,6 @@
 # Agent status
 
-_Updated 2026-11-30 07:58 UTC · paper trading_
+_Updated 2026-11-30 21:16 UTC · paper trading_
 
 | agent | equity | return | open | closed | wins | realized P&L | AI spend (month) |
 |---|---|---|---|---|---|---|---|
@@ -22,10 +22,10 @@ _Updated 2026-11-30 07:58 UTC · paper trading_
 
 | product | price | 6h trend | support | resistance | 1h candle | setup / why not |
 |---|---|---|---|---|---|---|
-| BTC-USD | 59,624.77 | range | 58439.555 | 61526.89 | - | waiting for a bullish 1h candle at support |
-| ETH-USD | 1,662.90 | range | 1665.51 | 1728.32 | bullish pin bar | range with untested support |
-| SOL-USD | 71.67 | range | 71.01 | 71.83 | bullish engulfing | target 71.8300 pays -2.18% vs risk 3.89% after 2.4% fees; need 2:1 |
-| PAXG-USD | 3,642.68 | up | 3639.0 | 3673.13 | - | waiting for a bullish 1h candle at support |
+| BTC-USD | 58,631.03 | down | 58439.555 | 60927.99 | bullish engulfing | downtrend: no longs |
+| ETH-USD | 1,636.27 | down | 1632.0 | 1689.58 | - | downtrend: no longs |
+| SOL-USD | 70.95 | down | 69.95 | 71.01 | bullish engulfing | downtrend: no longs |
+| PAXG-USD | 3,616.71 | up | 3597.65 | 3673.13 | - | waiting for a bullish 1h candle at support |
 
 ### priceaction: last closed trades
 
