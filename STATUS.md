@@ -1,10 +1,10 @@
 # Agent status
 
-_Updated 2026-12-06 23:15 UTC · paper trading_
+_Updated 2026-12-07 07:52 UTC · paper trading_
 
 | agent | equity | return | open | closed | wins | realized P&L | AI spend (month) |
 |---|---|---|---|---|---|---|---|
-| follow | $953.36 | -4.66% | 2 | 12 | 1 | $-50.12 | $0.00 |
+| follow | $957.51 | -4.25% | 1 | 13 | 2 | $-44.27 | $0.00 |
 | priceaction | $994.93 | -0.51% | 0 | 1 | 0 | $-5.07 | $0.00 |
 | trend | $992.63 | -0.74% | 0 | 2 | 0 | $-7.37 | $0.00 |
 
@@ -13,26 +13,25 @@ _Updated 2026-12-06 23:15 UTC · paper trading_
 | product | entry | stop | target | size | why |
 |---|---|---|---|---|---|
 | BTC-USD | 45,274.65 | 42,540.87 | 50,864.56 | $56 | 1/1 followed traders long, avg weight 34% |
-| ETH-USD | 1,311.66 | 1,229.04 | 1,477.13 | $54 | 1/1 followed traders long, avg weight 59% |
 
 ### follow: last closed trades
 
 | product | result | P&L | why it was taken |
 |---|---|---|---|
+| ETH-USD | target | $+5.85 | 1/1 followed traders long, avg weight 59% |
 | ETH-USD | stop | $-5.54 | 1/1 followed traders long, avg weight 32% |
 | BTC-USD | stop | $-10.71 | 1/1 followed traders long, avg weight 17% |
 | ETH-USD | stop | $-5.33 | 1/1 followed traders long, avg weight 15% |
 | BTC-USD | stop | $-5.07 | 1/1 followed traders long, avg weight 19% |
-| SOL-USD | stop | $-5.13 | 1/1 followed traders long, avg weight 13% |
 
 ### priceaction: chart read (6h structure, 1h trigger)
 
 | product | price | 6h trend | support | resistance | 1h candle | setup / why not |
 |---|---|---|---|---|---|---|
-| BTC-USD | 46,197.37 | range | 40810.66 | 61525.27 | - | waiting for a bullish 1h candle at support |
-| ETH-USD | 1,435.14 | range | 1477.01 | 1721.285 | - | waiting for a bullish 1h candle at support |
-| SOL-USD | 61.02 | range | 62.24 | 73.355 | - | waiting for a bullish 1h candle at support |
-| PAXG-USD | 3,780.90 | up | 3760.65 | 3800.0 | - | waiting for a bullish 1h candle at support |
+| BTC-USD | 47,875.39 | range | 40810.66 | 61525.27 | - | waiting for a bullish 1h candle at support |
+| ETH-USD | 1,489.13 | range | 1477.01 | 1721.285 | - | waiting for a bullish 1h candle at support |
+| SOL-USD | 61.70 | down | 62.24 | 62.95 | - | downtrend: no longs |
+| PAXG-USD | 3,740.48 | up | 3760.65 | 3759.5 | - | waiting for a bullish 1h candle at support |
 
 ### priceaction: last closed trades
 
