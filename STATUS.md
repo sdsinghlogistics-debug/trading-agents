@@ -1,6 +1,6 @@
 # Agent status
 
-_Updated 2026-12-18 01:25 UTC · paper trading_
+_Updated 2026-12-18 08:03 UTC · paper trading_
 
 | agent | equity | return | open | closed | wins | realized P&L | AI spend (month) |
 |---|---|---|---|---|---|---|---|
@@ -22,10 +22,10 @@ _Updated 2026-12-18 01:25 UTC · paper trading_
 
 | product | price | 6h trend | support | resistance | 1h candle | setup / why not |
 |---|---|---|---|---|---|---|
-| BTC-USD | 45,301.34 | down | 43628.88 | 48735.36 | - | downtrend: no longs |
-| ETH-USD | 1,450.13 | down | 1421.82 | 1515.25 | - | downtrend: no longs |
-| SOL-USD | 56.31 | down | 56.82 | 58.47 | - | downtrend: no longs |
-| PAXG-USD | 3,684.10 | down | 3697.06 | 3775.59 | - | downtrend: no longs |
+| BTC-USD | 44,760.92 | down | 43628.88 | 48735.36 | - | downtrend: no longs |
+| ETH-USD | 1,430.88 | range | 1421.82 | 1515.25 | - | waiting for a bullish 1h candle at support |
+| SOL-USD | 55.55 | range | 55.91 | 58.47 | - | waiting for a bullish 1h candle at support |
+| PAXG-USD | 3,650.67 | down | 3601.49 | 3694.81 | - | downtrend: no longs |
 
 ### priceaction: last closed trades
 
